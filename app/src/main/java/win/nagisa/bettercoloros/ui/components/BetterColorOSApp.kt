@@ -122,7 +122,7 @@ fun BetterColorOSApp(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Text(
-                        text = "开源仓库：https://github.com/nagisa-win/better-coloros",
+                        text = "开源仓库：https://github.com/dev-nagisa/better-coloros",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.primary
                     )

@@ -1,7 +1,7 @@
 # Better ColorOS 体验增强工具箱
 
-[![Build & Release Android APK](https://github.com/nagisa-win/better-coloros/actions/workflows/build-release.yml/badge.svg)](https://github.com/nagisa-win/better-coloros/actions/workflows/build-release.yml)
-[![GitHub Release](https://img.shields.io/github/v/release/nagisa-win/better-coloros?color=blue&logo=github)](https://github.com/nagisa-win/better-coloros/releases)
+[![Build & Release Android APK](https://github.com/dev-nagisa/better-coloros/actions/workflows/build-release.yml/badge.svg)](https://github.com/dev-nagisa/better-coloros/actions/workflows/build-release.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/dev-nagisa/better-coloros?color=blue&logo=github)](https://github.com/dev-nagisa/better-coloros/releases)
 [![License](https://img.shields.io/badge/License-GPL%20v3-green.svg)](LICENSE)
 
 专为 **OPPO / 一加 (ColorOS)** 用户量身打造的 **LSPosed (Zygisk)** 模块化体验优化工具箱。  
@@ -45,7 +45,7 @@
 - 已安装并启用 **LSPosed**（推荐 Zygisk 模式）
 
 ### 激活步骤
-1. 前往 [Releases 页面](https://github.com/nagisa-win/better-coloros/releases) 下载最新的 `better-coloros-release.apk` 并安装。
+1. 前往 [Releases 页面](https://github.com/dev-nagisa/better-coloros/releases) 下载最新的 `better-coloros-release.apk` 并安装。
 2. 打开 **LSPosed 管理器**：
    - 在模块列表中找到 **Better ColorOS** 并开启总开关；
    - 确认作用域（Scope）勾选了 **「相机」 (`com.oplus.camera`)** 与 **「相册」 (`com.coloros.gallery3d`)**。
@@ -79,5 +79,5 @@
 本项目基于 [GNU General Public License v3.0](LICENSE) 开源。
 致敬与感谢：
 - [OPCameraPro](https://github.com/Weverses/OPCameraPro) - 注入思路与底层 DexKit 实践参考
-- [coloros-gallery-copy](https://github.com/nagisa-win/coloros-gallery-copy) - 相册复制方案来源
+- [coloros-gallery-copy](https://github.com/dev-nagisa/coloros-gallery-copy) - 相册复制方案来源
 - [DexKit](https://github.com/LuckyPray/DexKit) & [EzXHelper](https://github.com/KyuubiRan/EzXHelper)
